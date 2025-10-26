@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ajay Chandran S - AI & Full Stack Developer Portfolio">
+    <meta name="author" content="Ajay Chandran S">
+    <title>Ajay Chandran S | AI & Full Stack Developer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Ajay<span class="highlight">.</span></a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <!-- Dark/Light Mode Toggle -->
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon moon-icon"></i>
+                    <i class="fas fa-sun sun-icon"></i>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Hi all 👋 I'm <span class="gradient-text">Ajay Chandran</span></h1>
+                    <p class="hero-subtitle">AI & Full Stack Developer | Python | Java | Machine Learning Enthusiast</p>
+                    <div class="typing-container">
+                        <span class="typing-prefix">I'm a </span>
+                        <span class="typing-text" id="typingText"></span>
+                        <span class="cursor">|</span>
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Contact Me
+                        </a>
+                        <a href="#" class="btn btn-secondary" download>
+                            <i class="fas fa-download"></i> Download Resume
+                        </a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/ajaychandran" target="_blank" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/ajaychandran" target="_blank" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:ajay@example.com" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About <span class="highlight">Me</span></h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="assets/images/profile.jpg" alt="Ajay Chandran S">
+                        <div class="glow-border"></div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Enthusiastic Developer & AI Innovator</h3>
+                    <p>
+                        Hello! I'm Ajay Chandran S, a passionate programmer from Trichy, Tamil Nadu, with a deep 
+                        enthusiasm for Artificial Intelligence, Machine Learning, and Full Stack Development. 
+                        I specialize in building intelligent applications that solve real-world problems.
+                    </p>
+                    <p>
+                        My journey in computer science has been driven by curiosity and innovation. From developing 
+                        AI-powered resume screening systems to creating comprehensive management applications, 
+                        I thrive on challenges that push the boundaries of technology.
+                    </p>
+                    <p>
+                        With expertise in Python, Java, and modern ML frameworks like TensorFlow and PyTorch, 
+                        I'm dedicated to continuous learning and contributing to the ever-evolving tech landscape.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h4>8.7</h4>
+                            <p>M.Sc CGPA</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>2+</h4>
+                            <p>Projects</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>1</h4>
+                            <p>Research Paper</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+            <p class="section-description">Technologies I work with</p>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-python skill-icon"></i>
+                    <h3>Python</h3>
+                    <p>Advanced</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-java skill-icon"></i>
+                    <h3>Java</h3>
+                    <p>Advanced</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-brain skill-icon"></i>
+                    <h3>TensorFlow</h3>
+                    <p>Intermediate</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-fire skill-icon"></i>
+                    <h3>PyTorch</h3>
+                    <p>Intermediate</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-robot skill-icon"></i>
+                    <h3>Keras</h3>
+                    <p>Intermediate</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-android skill-icon"></i>
+                    <h3>Kotlin</h3>
+                    <p>Intermediate</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-database skill-icon"></i>
+                    <h3>MySQL</h3>
+                    <p>Advanced</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-git-alt skill-icon"></i>
+                    <h3>Git</h3>
+                    <p>Advanced</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-fire-alt skill-icon"></i>
+                    <h3>Firebase</h3>
+                    <p>Intermediate</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-html5 skill-icon"></i>
+                    <h3>HTML/CSS</h3>
+                    <p>Advanced</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js skill-icon"></i>
+                    <h3>JavaScript</h3>
+                    <p>Intermediate</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-code skill-icon"></i>
+                    <h3>Machine Learning</h3>
+                    <p>Advanced</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+            <p class="section-description">Some of my recent work</p>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <i class="fas fa-file-alt project-icon"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>AI-Powered Resume Screener</h3>
+                        <p>
+                            An intelligent resume screening system using RAG (Retrieval-Augmented Generation) integration. 
+                            The application analyzes resumes, extracts key information, and provides intelligent matching 
+                            based on job requirements using advanced NLP techniques.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">RAG</span>
+                            <span class="tech-tag">NLP</span>
+                            <span class="tech-tag">Machine Learning</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">
+                            <i class="fas fa-external-link-alt"></i> View Project
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <i class="fas fa-mobile-alt project-icon"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>College Department Management System</h3>
+                        <p>
+                            A comprehensive Android application designed to streamline college department operations. 
+                            Features include student management, attendance tracking, grade management, and real-time 
+                            notifications for students and faculty.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Kotlin</span>
+                            <span class="tech-tag">Android</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">
+                            <i class="fas fa-external-link-alt"></i> View Project
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Research Section -->
+    <section class="education" id="education">
+        <div class="container">
+            <h2 class="section-title">Education & <span class="highlight">Research</span></h2>
+            <div class="education-content">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2025</span>
+                            <h3>M.Sc. Computer Science</h3>
+                            <p class="institution">Bishop Heber College, Trichy</p>
+                            <p class="grade">CGPA: 8.7</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2024</span>
+                            <h3>B.Sc. Computer Science</h3>
+                            <p class="institution">Bishop Heber College, Trichy</p>
+                            <p class="grade">CGPA: 8.0</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2021</span>
+                            <h3>Higher Secondary (12th)</h3>
+                            <p class="grade">Percentage: 74.5%</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2019</span>
+                            <h3>Secondary School (10th)</h3>
+                            <p class="grade">Percentage: 68.4%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="research-section">
+                    <h3>Research Publication</h3>
+                    <div class="research-card">
+                        <i class="fas fa-book-open research-icon"></i>
+                        <div class="research-content">
+                            <h4>Enhancing Sentiment Analysis through Aspect-Based Techniques</h4>
+                            <p class="research-date"><i class="fas fa-calendar"></i> March 2025</p>
+                            <p class="research-description">
+                                Research focused on improving sentiment analysis accuracy by implementing 
+                                aspect-based techniques for more granular opinion mining and classification.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+            <p class="section-description">Feel free to reach out for collaborations or just a friendly chat</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Trichy, Tamil Nadu, India</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>ajay@example.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 8903500558</p>
+                        </div>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="https://github.com/ajaychandran" target="_blank" class="social-icon">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/ajaychandran" target="_blank" class="social-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:ajay@example.com" class="social-icon">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                    <div class="form-group">
+                        <input type="text" name="name" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" id="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Made with <i class="fas fa-heart"></i> by Ajay Chandran | <span id="currentYear"></span></p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <!-- This is the floating WhatsApp chat button - easily customizable -->
+    <a href="https://wa.me/918903500558" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
