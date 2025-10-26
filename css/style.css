@@ -923,7 +923,7 @@ section {
 .whatsapp-float {
     position: fixed;
     bottom: 30px;
-    left: 30px;
+    right: 30px;
     width: 60px;
     height: 60px;
     background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
@@ -933,6 +933,7 @@ section {
     justify-content: center;
     color: white;
     font-size: 2rem;
+    text-decoration: none;
     box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
     z-index: 999;
     transition: var(--transition);
@@ -1026,7 +1027,7 @@ section {
         height: 55px;
         font-size: 1.75rem;
         bottom: 20px;
-        left: 20px;
+        right: 20px;
     }
 }
 
@@ -1064,7 +1065,7 @@ section {
         height: 50px;
         font-size: 1.5rem;
         bottom: 15px;
-        left: 15px;
+        right: 15px;
     }
 }
 
